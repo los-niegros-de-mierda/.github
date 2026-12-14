@@ -82,8 +82,8 @@ The people behind the repositories.
       <sub>Member</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/galliersec">
-        <img src="https://github.com/galliersec.png" width="80" alt="Arthur"/>
+      <a href="https://github.com/apavorava">
+        <img src="https://github.com/apavorava.png" width="80" alt="Arthur"/>
         <br/>
         <sub><b>Arthur</b></sub>
       </a>
