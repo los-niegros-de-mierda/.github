@@ -99,6 +99,24 @@ The people behind the repositories.
       <br/>
       <sub>Member</sub>
     </td>
+    <td align="center">
+      <a href="https://github.com/douglas666a">
+        <img src="https://github.com/douglas666a.png" width="80" alt="sensei"/>
+        <br/>
+        <sub><b>douglas</b></sub>
+      </a>
+      <br/>
+      <sub>Member</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/tampingforyou">
+        <img src="https://github.com/tampingforyou.png" width="80" alt="Meliodas"/>
+        <br/>
+        <sub><b>douglas</b></sub>
+      </a>
+      <br/>
+      <sub>Member</sub>
+    </td>
   </tr>
 </table>
 
