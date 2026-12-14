@@ -112,7 +112,7 @@ The people behind the repositories.
       <a href="https://github.com/tampingforyou">
         <img src="https://github.com/tampingforyou.png" width="80" alt="Meliodas"/>
         <br/>
-        <sub><b>douglas</b></sub>
+        <sub><b>Meliodas</b></sub>
       </a>
       <br/>
       <sub>Member</sub>
